@@ -105,6 +105,8 @@ xychart-beta
 - [Suse](https://www.suse.com/solutions/ai/) 🇩🇪 - Enterprise-grade AI/ML solutions for open-source environments.
 - [Next Epoch](https://nextepoch.ai/) 🇳🇱 - AI platform for developing and managing AI agents with full data sovereignty.
 - [Timefold](https://timefold.ai/) 🇧🇪 - Planning AI / constraint solver for optimization problems
+- [Natalia](https://getnatalia.com/) 🇫🇷 - AI voice assistant for business phone calls, automating inbound and outbound calls.
+- [Recapro](https://recapro.ai/) 🇫🇷 - AI-powered meeting transcription and structured report generation.
 
 ### Browsers
 - [Falkon](https://www.falkon.org/) 🇩🇪 - Lightweight Qt-based browser
@@ -127,8 +129,10 @@ xychart-beta
 - [Elastx](https://www.elastx.se) 🇸🇪 - Managed cloud hosting with a focus on sustainability.
 - [Exoscale](https://www.exoscale.com) 🇨🇭 - Scalable cloud infrastructure for developers.
 - [Filen](https://www.filen.io) 🇩🇪 - End-to-end encrypted cloud storage.
+- [France Nuage](https://france-nuage.fr/) 🇫🇷 - Sovereign open-source cloud platform built on European infrastructure.
 - [Fuga Cloud](https://www.fuga.cloud) 🇳🇱 - OpenStack-based public cloud platform.
 - [gridscale](https://www.gridscale.io) 🇩🇪 - Flexible IaaS and PaaS solutions.
+- [Hook0](https://hook0.com/) 🇫🇷 - Open-source webhooks-as-a-service platform, built in Rust.
 - [Infomaniak kDrive](https://www.infomaniak.com/en/kdrive) 🇨🇭 - Cloud storage with collaboration tools.
 - [Internxt](https://www.internxt.com) 🇪🇸 - Decentralized cloud storage prioritizing privacy.
 - [IONOS](https://www.ionos.com) 🇩🇪 - Comprehensive cloud and web hosting services.
@@ -163,6 +167,7 @@ xychart-beta
 
 ### Cybersecurity
 - [Bitdefender](https://www.bitdefender.com/) 🇷🇴 - Cybersecurity and antivirus software company.
+- [Cloud-IAM](https://cloud-iam.com/) 🇫🇷 - Managed Keycloak SaaS for identity and access management. ISO 27001, SOC 2, SecNumCloud 3.2 certified.
 - [IPXO](https://www.ipxo.com/) 🇱🇹 - The network platform for IPv4 leasing, management, threat intelligence, and IPv6 capabilities.
 
 ### Database Management Systems
