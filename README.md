@@ -284,6 +284,7 @@ xychart-beta
 - [Joplin](https://joplinapp.org/) 🇫🇷 - Note-taking app with sync and encryption.
 - [LibreOffice](https://www.libreoffice.org/) 🇩🇪 - Free and open-source office suite.
 - [OnlyOffice](https://www.onlyoffice.com/) 🇱🇻 - Collaborative office suite for teams.
+- [Consulting Cockpit](https://www.consultingcockpit.com/) 🇩🇪 - Suite for small consulting business.
 
 ### Quantum Computing
 - [QBLOX](https://www.qblox.com/) 🇳🇱 - Qubit agnostic control electronics.
