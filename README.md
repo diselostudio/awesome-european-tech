@@ -248,6 +248,7 @@ xychart-beta
 - [Bolt](https://bolt.eu/) 🇪🇪 - Mobility company offering ride-hailing and other services.
 - [Spotify](https://www.spotify.com/) 🇸🇪 - Audio streaming and media services provider.
 - [Trivago](https://www.trivago.com/) 🇩🇪 - Travel fare aggregator and travel metasearch engine.
+- [PuraSIM](https://purasim.com/en) - Spain-based travel eSIM platform providing prepaid mobile data for international travelers.
 
 ### Navigation apps
 - [HERE WeGo Maps & Navigation](https://wego.here.com) 🇳🇱
