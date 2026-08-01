@@ -162,6 +162,7 @@ xychart-beta
 - [Wire](https://wire.com/) 🇨🇭 - Secure enterprise communication platform.
 
 ### Cybersecurity
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) 🇫🇷 - Open-source, self-hosted platform for autonomous AI penetration testing across web, API, Active Directory, and Kubernetes.
 - [Bitdefender](https://www.bitdefender.com/) 🇷🇴 - Cybersecurity and antivirus software company.
 - [IPXO](https://www.ipxo.com/) 🇱🇹 - The network platform for IPv4 leasing, management, threat intelligence, and IPv6 capabilities.
 
