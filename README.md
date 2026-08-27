@@ -205,6 +205,7 @@ xychart-beta
 - [PrestaShop](https://www.prestashop.com/) 🇫🇷 - Open-source e-commerce platform.
 - [Shopware](https://www.shopware.com/) 🇩🇪 - Modern e-commerce solutions for businesses.
 - [Shoperb](https://www.shoperb.com/) 🇵🇱 -  e-commerce platform.
+- [Unchained Engine](https://unchained.shop/) 🇨🇭 - Open-source headless commerce framework (Node.js, GraphQL, EUPL-1.2) with a built-in MCP server for AI agents; self-hostable, Swiss FADP & GDPR-ready.
 - [Vinted](https://www.vinted.com/) 🇱🇹 - An online marketplace for second-hand fashion.
 - [Wolt](https://wolt.com/) 🇫🇮 - Food delivery service. (Now owned by US-based DoorDash.)
 
