@@ -91,9 +91,9 @@ config:
 ---
 xychart-beta
     title "Number of Projects by Country"
-    x-axis ["🇩🇪", "🇳🇱", "🇫🇷", "🇨🇭", "🇬🇧", "🇧🇪", "🇮🇹", "🇫🇮", "🇨🇿", "🇩🇰", "🇱🇹", "🇸🇪", "🇷🇴", "🇪🇸", "🇳🇴", "🇵🇱", "🇱🇺", "🇲🇹", "🇭🇺", "🇵🇹", "🇧🇬", "🇮🇸", "🇸🇮", "🇱🇻", "🇨🇾", "🇸🇰", "🇦🇹", "🇪🇪"]
+    x-axis ["🇩🇪", "🇳🇱", "🇫🇷", "🇨🇭", "🇬🇧", "🇧🇪", "🇮🇹", "🇫🇮", "🇨🇿", "🇩🇰", "🇱🇹", "🇸🇪", "🇷🇴", "🇪🇸", "🇳🇴", "🇵🇱", "🇱🇺", "🇲🇹", "🇭🇺", "🇵🇹", "🇧🇬", "🇮🇸", "🇸🇮", "🇱🇻", "🇨🇾", "🇸🇰", "🇦🇹", "🇪🇪", "🇪🇺"]
     y-axis "Number of Projects" 0 --> 60
-    bar [49, 28, 23, 21, 8, 7, 7, 5, 5, 5, 7, 6, 4, 4, 3, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]
+    bar [49, 28, 23, 21, 8, 7, 7, 5, 5, 5, 7, 6, 4, 4, 3, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]
 ```
 ---
 
@@ -178,6 +178,7 @@ xychart-beta
 - [Bunny DNS](https://bunny.net/dns) 🇲🇹
 - [ClouDNS](https://www.cloudns.net) 🇧🇬
 - [deSEC](https://www.desec.io) 🇩🇪
+- [DNS4EU](https://joindns4.eu) 🇪🇺 - multinational EU initiative for secure, private and severign DNS.
 - [EuroDNS DNS](https://www.eurodns.com) 🇱🇺
 - [Exoscale DNS](https://www.exoscale.com/dns) 🇨🇭
 - [Hostinger](https://www.hostinger.com/) 🇱🇹
