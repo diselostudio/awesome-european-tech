@@ -98,6 +98,7 @@ xychart-beta
 ---
 
 ### AI
+- [2BA.AI](https://2ba.ai/) 🇩🇰 - OpenAI-compatible AI gateway. EU-hosted inference with zero logging and predictable capacity.
 - [Cradle.bio](https://www.cradle.bio/) 🇳🇱 - AI-driven protein engineering for synthetic biology.
 - [Gcore](https://gcore.com/) 🇱🇺 - Edge AI, cloud, and content delivery solutions.
 - [Leya](https://www.leya.law/) 🇸🇪 - AI-powered legal research and contract analysis platform.
