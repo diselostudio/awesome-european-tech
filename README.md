@@ -162,6 +162,7 @@ xychart-beta
 - [Wire](https://wire.com/) 🇨🇭 - Secure enterprise communication platform.
 
 ### Cybersecurity
+- [Beamfar](https://beamfar.com/) 🇷🇴 - EU-hosted external website monitoring, SSL/DNS/SEO & security alerting, and 30 free zero-storage browser diagnostic tools.
 - [Bitdefender](https://www.bitdefender.com/) 🇷🇴 - Cybersecurity and antivirus software company.
 - [IPXO](https://www.ipxo.com/) 🇱🇹 - The network platform for IPv4 leasing, management, threat intelligence, and IPv6 capabilities.
 
