@@ -215,6 +215,7 @@ xychart-beta
 - [Monzo](https://monzo.com/) 🇬🇧 - digital bank.
 - [N26](https://n26.com/) 🇩🇪 - Mobile-first banking with no hidden fees.
 - [Revolut](https://www.revolut.com/) 🇬🇧 - Digital banking and currency exchange app.
+- [secuveri](https://secuveri.com) 🇨🇭 - Identity and age verification API (KYC), EU-hosted.
 - [Smartbill](https://www.smartbill.ro/) 🇷🇴 - Fintech company offering billing solutions.
 - [Starling Bank](https://www.starlingbank.com/) 🇬🇧 - Digital challenger bank.
 - [Wise (ex TransferWise)](https://wise.com/) 🇬🇧 - Low-cost international money transfers.
