@@ -130,6 +130,7 @@ xychart-beta
 - [Fuga Cloud](https://www.fuga.cloud) 🇳🇱 - OpenStack-based public cloud platform.
 - [gridscale](https://www.gridscale.io) 🇩🇪 - Flexible IaaS and PaaS solutions.
 - [Infomaniak kDrive](https://www.infomaniak.com/en/kdrive) 🇨🇭 - Cloud storage with collaboration tools.
+- [InlineStyle](https://www.inlinestyle.it/) 🇮🇹 - Open source, ad-free cloud hosted in Europe for files, docs, photos, video, music, email, games and personal websites.
 - [Internxt](https://www.internxt.com) 🇪🇸 - Decentralized cloud storage prioritizing privacy.
 - [IONOS](https://www.ionos.com) 🇩🇪 - Comprehensive cloud and web hosting services.
 - [Jottacloud](https://www.jottacloud.com) 🇳🇴 - Cloud backup and file storage.
