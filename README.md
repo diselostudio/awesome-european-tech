@@ -319,6 +319,7 @@ xychart-beta
 - [cloudscale](https://www.cloudscale.ch) 🇨🇭
 - [Combell Cloud](https://www.combell.com/en/cloud) 🇧🇪
 - [Contabo](https://www.contabo.com) 🇩🇪
+- [Heijsen](https://heijsen.nl) 🇳🇱 - Managed WordPress hosting, WooCommerce hosting and Managed VPS from Nijmegen.
 - [Hetzner](https://www.hetzner.com) 🇩🇪
 - [NordVPN](https://nordvpn.com/) 🇱🇹
 - [netcup](https://www.netcup.eu) 🇩🇪
