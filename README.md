@@ -127,6 +127,7 @@ xychart-beta
 - [Elastx](https://www.elastx.se) 🇸🇪 - Managed cloud hosting with a focus on sustainability.
 - [Exoscale](https://www.exoscale.com) 🇨🇭 - Scalable cloud infrastructure for developers.
 - [Filen](https://www.filen.io) 🇩🇪 - End-to-end encrypted cloud storage.
+- [Files.fm](https://files.fm) 🇱🇻 - Cloud storage and large file sharing, since 2008.
 - [Fuga Cloud](https://www.fuga.cloud) 🇳🇱 - OpenStack-based public cloud platform.
 - [gridscale](https://www.gridscale.io) 🇩🇪 - Flexible IaaS and PaaS solutions.
 - [Infomaniak kDrive](https://www.infomaniak.com/en/kdrive) 🇨🇭 - Cloud storage with collaboration tools.
