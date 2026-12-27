@@ -100,6 +100,7 @@ xychart-beta
 ### AI
 - [Cradle.bio](https://www.cradle.bio/) 🇳🇱 - AI-driven protein engineering for synthetic biology.
 - [Gcore](https://gcore.com/) 🇱🇺 - Edge AI, cloud, and content delivery solutions.
+- [GreenPT](https://greenpt.com/api) 🇳🇱 - Dutch inference API for open-weight language models with EU processing by default.
 - [Leya](https://www.leya.law/) 🇸🇪 - AI-powered legal research and contract analysis platform.
 - [Mistral AI](https://mistral.ai/) 🇫🇷 - Open-source AI models for developers and enterprises.
 - [Suse](https://www.suse.com/solutions/ai/) 🇩🇪 - Enterprise-grade AI/ML solutions for open-source environments.
